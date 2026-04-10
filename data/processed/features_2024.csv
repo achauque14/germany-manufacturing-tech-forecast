@@ -1,0 +1,270 @@
+country_code,country,nace_code,sector,year,ai_used_pct,dii_high_pct,dii_low_pct,dii_veryhigh_pct,dii_verylow_pct,ict_specialists_pct,ict_training_any_pct,high_adopter
+AT,Austria,C10-C12,Manufacture of food products; beverages and tobacco products,2024,13.48,17.39,33.14,4.77,44.7,11.97,15.02,1
+AT,Austria,C24_C25,"Manufacture of basic metals and fabricated metal products, except machinery and equipment",2024,19.9,30.19,42.83,6.54,20.44,17.92,22.61,1
+AT,Austria,C31-C33,"Manufacture of furniture; jewellery, musical instruments, toys; repair and installation of machinery and equipment",2024,28.32,30.54,45.94,6.32,17.21,10.37,19.72,1
+BE,Belgium,C19,Manufacture of coke and refined petroleum products,2024,83.33,0.0,0.0,100.0,0.0,83.33,83.33,1
+BG,Bulgaria,C29_C30,"Manufacture of motor vehicles, trailers, semi-trailers and of other transport equipment",2024,16.45,19.03,42.0,7.6,31.38,15.17,17.25,1
+CY,Cyprus,C10-C12,Manufacture of food products; beverages and tobacco products,2024,1.52,15.03,47.48,2.1,35.38,7.35,21.34,0
+CY,Cyprus,C13-C15,"Manufacture of textiles, wearing apparel, leather and related products",2024,0.0,13.59,57.28,0.0,29.13,0.0,7.28,0
+CY,Cyprus,C16-C18,"Manufacture of wood, paper, printing and reproduction",2024,1.51,6.73,44.78,0.0,48.49,1.74,6.73,0
+CY,Cyprus,C20,Manufacture of chemicals and chemical products,2024,0.0,25.76,46.54,6.93,20.78,6.93,26.73,0
+CY,Cyprus,C21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,2024,0.0,70.47,15.88,13.65,0.0,40.94,54.59,0
+CY,Cyprus,C22_C23,Manufacture of rubber and plastic products and other non-metallic mineral products,2024,5.11,12.02,41.74,0.0,46.24,3.76,17.27,0
+CY,Cyprus,C24_C25,"Manufacture of basic metals and fabricated metal products, except machinery and equipment",2024,3.31,6.8,41.67,0.0,51.53,2.33,10.6,0
+CY,Cyprus,C27,Manufacture of electrical equipment,2024,0.0,11.11,61.11,0.0,27.78,0.0,5.56,0
+CY,Cyprus,C28,Manufacture of machinery and equipment n.e.c.,2024,7.74,30.65,53.87,0.0,15.48,7.74,22.91,0
+CY,Cyprus,C29_C30,"Manufacture of motor vehicles, trailers, semi-trailers and of other transport equipment",2024,0.0,0.0,51.02,0.0,48.98,0.0,0.0,0
+CY,Cyprus,C31-C33,"Manufacture of furniture; jewellery, musical instruments, toys; repair and installation of machinery and equipment",2024,7.62,32.02,33.74,1.91,32.33,7.55,24.55,0
+CZ,Czechia,C10-C12,Manufacture of food products; beverages and tobacco products,2024,5.44,21.99,30.98,4.09,42.94,7.5,17.46,0
+CZ,Czechia,C13-C15,"Manufacture of textiles, wearing apparel, leather and related products",2024,5.17,26.07,36.14,3.16,34.63,5.44,22.28,0
+CZ,Czechia,C16-C18,"Manufacture of wood, paper, printing and reproduction",2024,6.75,20.25,32.85,2.53,44.37,7.56,21.35,0
+CZ,Czechia,C20,Manufacture of chemicals and chemical products,2024,18.64,51.19,29.11,16.65,3.04,22.96,61.19,1
+CZ,Czechia,C21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,2024,21.04,62.8,27.16,10.04,0.0,24.94,41.3,1
+CZ,Czechia,C22_C23,Manufacture of rubber and plastic products and other non-metallic mineral products,2024,12.82,26.41,42.54,6.92,24.13,9.83,27.39,1
+CZ,Czechia,C24_C25,"Manufacture of basic metals and fabricated metal products, except machinery and equipment",2024,4.95,20.61,49.52,2.19,27.68,6.95,23.72,0
+CZ,Czechia,C26,"Manufacture of computer, electronic and optical products",2024,17.82,45.42,31.09,12.72,10.77,24.15,38.42,1
+CZ,Czechia,C27,Manufacture of electrical equipment,2024,13.84,31.41,44.07,8.75,15.77,18.81,29.7,1
+CZ,Czechia,C28,Manufacture of machinery and equipment n.e.c.,2024,15.72,40.27,39.35,9.53,10.85,18.96,41.28,1
+CZ,Czechia,C29_C30,"Manufacture of motor vehicles, trailers, semi-trailers and of other transport equipment",2024,17.72,40.75,24.3,14.86,20.09,30.55,50.36,1
+CZ,Czechia,C31-C33,"Manufacture of furniture; jewellery, musical instruments, toys; repair and installation of machinery and equipment",2024,9.72,29.07,37.28,2.25,31.39,10.74,28.45,0
+DE,Germany,C10-C12,Manufacture of food products; beverages and tobacco products,2024,9.25,18.68,34.8,3.97,42.56,6.39,14.75,0
+DE,Germany,C13-C15,"Manufacture of textiles, wearing apparel, leather and related products",2024,15.67,36.85,41.52,8.81,12.82,14.96,30.31,1
+DE,Germany,C16-C18,"Manufacture of wood, paper, printing and reproduction",2024,15.8,32.04,46.91,6.08,14.97,12.01,20.35,1
+DE,Germany,C20,Manufacture of chemicals and chemical products,2024,23.02,48.23,27.91,19.93,3.93,31.72,48.62,1
+DE,Germany,C21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,2024,38.25,44.75,20.25,32.75,2.5,46.25,60.25,1
+DE,Germany,C22_C23,Manufacture of rubber and plastic products and other non-metallic mineral products,2024,18.98,38.65,43.71,7.65,10.01,17.89,36.47,1
+DE,Germany,C24_C25,"Manufacture of basic metals and fabricated metal products, except machinery and equipment",2024,12.69,25.12,56.38,4.94,13.56,12.2,25.29,1
+DE,Germany,C26,"Manufacture of computer, electronic and optical products",2024,28.73,53.8,28.89,15.47,1.81,29.45,46.23,1
+DE,Germany,C27,Manufacture of electrical equipment,2024,19.84,47.39,35.96,11.39,5.22,26.73,44.06,1
+DE,Germany,C28,Manufacture of machinery and equipment n.e.c.,2024,20.13,44.31,38.27,11.39,6.04,23.17,37.81,1
+DE,Germany,C29_C30,"Manufacture of motor vehicles, trailers, semi-trailers and of other transport equipment",2024,20.85,41.27,37.83,12.59,8.31,26.12,41.22,1
+DE,Germany,C31-C33,"Manufacture of furniture; jewellery, musical instruments, toys; repair and installation of machinery and equipment",2024,15.68,33.72,43.76,4.92,17.58,10.35,23.35,1
+DK,Denmark,C10-C12,Manufacture of food products; beverages and tobacco products,2024,14.32,34.09,30.93,9.62,25.37,13.25,21.45,1
+DK,Denmark,C13-C15,"Manufacture of textiles, wearing apparel, leather and related products",2024,22.97,59.23,10.89,17.24,12.64,26.86,41.1,1
+DK,Denmark,C16-C18,"Manufacture of wood, paper, printing and reproduction",2024,17.75,44.68,40.69,6.85,7.78,8.22,27.84,1
+DK,Denmark,C19,Manufacture of coke and refined petroleum products,2024,0.0,100.0,0.0,0.0,0.0,100.0,100.0,0
+DK,Denmark,C20,Manufacture of chemicals and chemical products,2024,30.69,33.42,41.48,25.1,0.0,26.16,30.44,1
+DK,Denmark,C21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,2024,21.95,78.05,0.0,21.95,0.0,34.0,37.01,1
+DK,Denmark,C22_C23,Manufacture of rubber and plastic products and other non-metallic mineral products,2024,25.09,40.02,39.09,14.9,5.99,17.68,44.66,1
+DK,Denmark,C24_C25,"Manufacture of basic metals and fabricated metal products, except machinery and equipment",2024,12.64,40.16,50.48,5.03,4.33,7.04,28.38,1
+DK,Denmark,C26,"Manufacture of computer, electronic and optical products",2024,36.6,48.94,25.17,25.89,0.0,34.14,48.98,1
+DK,Denmark,C27,Manufacture of electrical equipment,2024,31.92,53.29,28.28,18.43,0.0,34.87,54.36,1
+DK,Denmark,C28,Manufacture of machinery and equipment n.e.c.,2024,32.06,45.67,32.73,16.16,5.44,21.17,36.48,1
+DK,Denmark,C29_C30,"Manufacture of motor vehicles, trailers, semi-trailers and of other transport equipment",2024,30.87,47.58,20.19,18.25,13.98,17.91,35.8,1
+DK,Denmark,C31-C33,"Manufacture of furniture; jewellery, musical instruments, toys; repair and installation of machinery and equipment",2024,16.35,41.61,39.77,13.56,5.06,11.43,35.45,1
+EE,Estonia,C10-C12,Manufacture of food products; beverages and tobacco products,2024,8.79,27.25,35.55,6.37,30.83,4.53,17.6,0
+EE,Estonia,C13-C15,"Manufacture of textiles, wearing apparel, leather and related products",2024,4.48,23.49,40.63,5.68,30.2,3.83,10.35,0
+EE,Estonia,C16-C18,"Manufacture of wood, paper, printing and reproduction",2024,7.77,21.62,36.92,2.66,38.79,10.42,16.74,0
+EE,Estonia,C19,Manufacture of coke and refined petroleum products,2024,33.33,66.67,33.33,0.0,0.0,66.67,66.67,1
+EE,Estonia,C20,Manufacture of chemicals and chemical products,2024,27.96,25.81,41.13,23.39,9.68,14.52,33.6,1
+EE,Estonia,C21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,2024,0.0,83.33,16.67,0.0,0.0,16.67,33.33,0
+EE,Estonia,C22_C23,Manufacture of rubber and plastic products and other non-metallic mineral products,2024,21.12,32.84,45.24,7.93,13.99,10.2,23.79,1
+EE,Estonia,C24_C25,"Manufacture of basic metals and fabricated metal products, except machinery and equipment",2024,9.44,11.81,54.77,1.92,31.49,1.61,6.33,0
+EE,Estonia,C26,"Manufacture of computer, electronic and optical products",2024,31.4,37.79,19.77,22.09,20.35,28.49,33.14,1
+EE,Estonia,C27,Manufacture of electrical equipment,2024,15.34,39.92,39.07,12.88,8.14,26.86,35.42,1
+EE,Estonia,C28,Manufacture of machinery and equipment n.e.c.,2024,5.27,33.9,29.25,1.48,35.37,10.34,14.35,0
+EE,Estonia,C29_C30,"Manufacture of motor vehicles, trailers, semi-trailers and of other transport equipment",2024,3.75,31.24,45.32,9.17,14.28,14.44,30.34,0
+EE,Estonia,C31-C33,"Manufacture of furniture; jewellery, musical instruments, toys; repair and installation of machinery and equipment",2024,6.46,20.93,44.05,1.24,33.78,2.45,10.38,0
+EL,Greece,C10-C12,Manufacture of food products; beverages and tobacco products,2024,9.75,6.23,32.92,1.62,59.24,6.84,12.42,0
+EL,Greece,C13-C15,"Manufacture of textiles, wearing apparel, leather and related products",2024,2.65,26.39,36.78,0.0,36.83,7.03,13.66,0
+EL,Greece,C16-C18,"Manufacture of wood, paper, printing and reproduction",2024,3.76,16.86,28.92,1.35,52.87,15.3,18.35,0
+EL,Greece,C19,Manufacture of coke and refined petroleum products,2024,57.14,28.57,42.86,28.57,0.0,57.14,57.14,1
+EL,Greece,C20,Manufacture of chemicals and chemical products,2024,9.8,20.69,53.9,4.29,21.12,14.16,22.93,0
+EL,Greece,C21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,2024,37.91,38.56,25.82,27.78,7.84,58.5,61.44,1
+EL,Greece,C22_C23,Manufacture of rubber and plastic products and other non-metallic mineral products,2024,4.06,5.97,21.1,0.4,72.53,2.34,5.14,0
+EL,Greece,C24_C25,"Manufacture of basic metals and fabricated metal products, except machinery and equipment",2024,6.9,9.85,34.15,0.68,55.32,5.46,11.3,0
+EL,Greece,C26,"Manufacture of computer, electronic and optical products",2024,21.28,23.82,21.66,11.86,42.66,18.64,18.64,1
+EL,Greece,C27,Manufacture of electrical equipment,2024,0.0,27.34,13.98,0.0,58.68,24.73,34.89,0
+EL,Greece,C28,Manufacture of machinery and equipment n.e.c.,2024,8.9,6.09,18.69,5.54,69.68,17.67,17.67,0
+EL,Greece,C29_C30,"Manufacture of motor vehicles, trailers, semi-trailers and of other transport equipment",2024,1.96,4.12,17.65,1.96,76.27,4.31,4.31,0
+EL,Greece,C31-C33,"Manufacture of furniture; jewellery, musical instruments, toys; repair and installation of machinery and equipment",2024,6.64,15.76,32.74,3.1,48.4,11.34,11.56,0
+ES,Spain,C10-C12,Manufacture of food products; beverages and tobacco products,2024,8.07,27.67,41.51,5.38,25.44,6.37,22.28,0
+ES,Spain,C13-C15,"Manufacture of textiles, wearing apparel, leather and related products",2024,5.59,13.74,35.0,1.74,49.52,2.5,8.61,0
+ES,Spain,C16-C18,"Manufacture of wood, paper, printing and reproduction",2024,9.8,21.24,46.78,3.57,28.41,6.13,17.01,0
+ES,Spain,C19,Manufacture of coke and refined petroleum products,2024,80.0,20.0,0.0,80.0,0.0,80.0,100.0,1
+ES,Spain,C20,Manufacture of chemicals and chemical products,2024,13.31,29.7,42.4,9.56,18.35,13.75,26.11,1
+ES,Spain,C21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,2024,28.26,47.93,17.75,32.23,2.08,61.96,71.03,1
+ES,Spain,C22_C23,Manufacture of rubber and plastic products and other non-metallic mineral products,2024,9.27,22.63,40.03,3.91,33.42,6.66,18.9,0
+ES,Spain,C24_C25,"Manufacture of basic metals and fabricated metal products, except machinery and equipment",2024,8.95,17.12,48.49,1.65,32.74,5.22,16.71,0
+ES,Spain,C27,Manufacture of electrical equipment,2024,13.32,32.65,49.38,10.03,7.94,13.69,27.37,1
+ES,Spain,C28,Manufacture of machinery and equipment n.e.c.,2024,12.52,30.24,50.26,4.41,15.09,10.89,23.46,1
+ES,Spain,C29_C30,"Manufacture of motor vehicles, trailers, semi-trailers and of other transport equipment",2024,17.1,30.16,33.9,9.4,26.54,14.83,27.92,1
+ES,Spain,C31-C33,"Manufacture of furniture; jewellery, musical instruments, toys; repair and installation of machinery and equipment",2024,9.0,20.31,45.31,1.61,32.76,5.03,13.55,0
+FI,Finland,C24_C25,"Manufacture of basic metals and fabricated metal products, except machinery and equipment",2024,16.62,50.74,39.93,6.4,2.93,9.45,18.45,1
+FR,France,C10-C12,Manufacture of food products; beverages and tobacco products,2024,2.4,8.13,28.86,1.51,61.51,3.13,8.07,0
+FR,France,C13-C15,"Manufacture of textiles, wearing apparel, leather and related products",2024,11.78,25.91,41.55,7.82,24.72,8.83,20.27,1
+FR,France,C16-C18,"Manufacture of wood, paper, printing and reproduction",2024,5.44,17.74,46.29,1.22,34.76,7.71,11.09,0
+FR,France,C22_C23,Manufacture of rubber and plastic products and other non-metallic mineral products,2024,8.72,23.33,48.61,6.63,21.43,13.62,16.38,0
+FR,France,C24_C25,"Manufacture of basic metals and fabricated metal products, except machinery and equipment",2024,6.92,15.52,59.52,3.14,21.82,5.55,16.21,0
+FR,France,C26,"Manufacture of computer, electronic and optical products",2024,15.71,48.67,39.17,8.4,3.75,23.52,30.91,1
+FR,France,C27,Manufacture of electrical equipment,2024,16.83,35.1,42.63,8.77,13.5,17.04,29.84,1
+FR,France,C28,Manufacture of machinery and equipment n.e.c.,2024,11.26,24.66,61.95,2.98,10.41,10.27,14.97,0
+FR,France,C29_C30,"Manufacture of motor vehicles, trailers, semi-trailers and of other transport equipment",2024,11.21,24.14,41.8,10.58,23.49,24.88,31.35,0
+FR,France,C31-C33,"Manufacture of furniture; jewellery, musical instruments, toys; repair and installation of machinery and equipment",2024,11.98,13.78,52.89,5.77,27.56,7.92,13.87,1
+HR,Croatia,C10-C12,Manufacture of food products; beverages and tobacco products,2024,5.24,5.78,27.35,2.79,64.08,3.32,12.33,0
+HR,Croatia,C13-C15,"Manufacture of textiles, wearing apparel, leather and related products",2024,8.31,6.28,26.88,2.05,64.79,3.14,6.92,0
+HR,Croatia,C16-C18,"Manufacture of wood, paper, printing and reproduction",2024,4.83,17.86,37.83,1.07,43.24,2.58,7.64,0
+HR,Croatia,C22_C23,Manufacture of rubber and plastic products and other non-metallic mineral products,2024,8.91,13.37,48.46,2.07,36.1,5.64,22.51,0
+HR,Croatia,C24_C25,"Manufacture of basic metals and fabricated metal products, except machinery and equipment",2024,3.72,17.06,43.66,2.14,37.14,3.64,19.2,0
+HR,Croatia,C27,Manufacture of electrical equipment,2024,8.64,38.47,40.33,4.7,16.5,10.72,16.73,0
+HR,Croatia,C28,Manufacture of machinery and equipment n.e.c.,2024,10.25,31.42,49.63,4.53,14.42,21.53,31.02,0
+HR,Croatia,C29_C30,"Manufacture of motor vehicles, trailers, semi-trailers and of other transport equipment",2024,25.51,57.81,10.49,6.2,25.51,11.74,33.55,1
+HR,Croatia,C31-C33,"Manufacture of furniture; jewellery, musical instruments, toys; repair and installation of machinery and equipment",2024,20.45,14.98,57.98,1.33,25.71,4.0,13.61,1
+HU,Hungary,C10-C12,Manufacture of food products; beverages and tobacco products,2024,2.7,10.13,25.85,2.37,61.66,5.78,10.31,0
+HU,Hungary,C13-C15,"Manufacture of textiles, wearing apparel, leather and related products",2024,1.34,7.2,31.29,0.45,61.06,1.58,8.28,0
+HU,Hungary,C16-C18,"Manufacture of wood, paper, printing and reproduction",2024,4.04,10.35,36.64,1.06,51.96,3.2,8.14,0
+HU,Hungary,C19,Manufacture of coke and refined petroleum products,2024,50.0,50.0,0.0,50.0,0.0,50.0,100.0,1
+HU,Hungary,C20,Manufacture of chemicals and chemical products,2024,10.78,40.08,32.68,7.42,19.82,12.74,26.74,0
+HU,Hungary,C21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,2024,11.54,38.46,42.31,9.62,9.62,36.54,46.15,1
+HU,Hungary,C22_C23,Manufacture of rubber and plastic products and other non-metallic mineral products,2024,3.94,14.9,31.33,3.31,50.46,8.36,18.15,0
+HU,Hungary,C24_C25,"Manufacture of basic metals and fabricated metal products, except machinery and equipment",2024,4.02,10.39,41.34,0.52,47.75,6.14,16.57,0
+HU,Hungary,C26,"Manufacture of computer, electronic and optical products",2024,15.21,40.33,33.66,10.58,15.43,27.81,37.89,1
+HU,Hungary,C27,Manufacture of electrical equipment,2024,8.71,35.32,29.14,3.38,32.16,19.11,33.63,0
+HU,Hungary,C28,Manufacture of machinery and equipment n.e.c.,2024,8.96,27.35,40.72,3.1,28.83,11.64,27.72,0
+HU,Hungary,C29_C30,"Manufacture of motor vehicles, trailers, semi-trailers and of other transport equipment",2024,7.77,41.9,21.77,9.87,26.46,30.7,42.37,0
+HU,Hungary,C31-C33,"Manufacture of furniture; jewellery, musical instruments, toys; repair and installation of machinery and equipment",2024,4.29,15.59,44.12,1.09,39.2,4.52,14.24,0
+IE,Ireland,C10-C12,Manufacture of food products; beverages and tobacco products,2024,17.22,61.21,24.78,11.14,2.87,18.08,35.99,1
+IE,Ireland,C13-C15,"Manufacture of textiles, wearing apparel, leather and related products",2024,6.55,43.1,31.31,5.71,19.88,8.33,23.81,0
+IE,Ireland,C16-C18,"Manufacture of wood, paper, printing and reproduction",2024,1.2,15.35,53.31,9.69,21.65,5.98,18.33,0
+IE,Ireland,C19,Manufacture of coke and refined petroleum products,2024,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0
+IE,Ireland,C20,Manufacture of chemicals and chemical products,2024,27.21,44.6,18.13,27.82,9.45,17.61,40.96,1
+IE,Ireland,C21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,2024,46.12,53.68,9.02,37.3,0.0,50.48,64.73,1
+IE,Ireland,C22_C23,Manufacture of rubber and plastic products and other non-metallic mineral products,2024,32.19,28.98,48.97,13.03,9.02,8.08,21.84,1
+IE,Ireland,C24_C25,"Manufacture of basic metals and fabricated metal products, except machinery and equipment",2024,19.13,29.03,51.84,4.29,14.84,4.91,21.59,1
+IE,Ireland,C26,"Manufacture of computer, electronic and optical products",2024,41.45,54.49,16.28,26.65,2.58,27.69,44.87,1
+IE,Ireland,C27,Manufacture of electrical equipment,2024,10.26,39.4,42.99,4.79,12.82,4.79,12.14,0
+IE,Ireland,C28,Manufacture of machinery and equipment n.e.c.,2024,15.03,30.89,36.72,14.37,18.03,10.16,32.21,1
+IE,Ireland,C29_C30,"Manufacture of motor vehicles, trailers, semi-trailers and of other transport equipment",2024,12.82,44.02,15.38,9.4,31.2,23.08,31.62,1
+IE,Ireland,C31-C33,"Manufacture of furniture; jewellery, musical instruments, toys; repair and installation of machinery and equipment",2024,8.22,21.73,37.42,18.62,22.24,16.48,30.36,0
+IT,Italy,C10-C12,Manufacture of food products; beverages and tobacco products,2024,5.71,17.44,41.83,2.56,38.17,6.21,17.65,0
+IT,Italy,C13-C15,"Manufacture of textiles, wearing apparel, leather and related products",2024,4.61,19.72,45.0,1.67,33.61,3.61,17.9,0
+IT,Italy,C16-C18,"Manufacture of wood, paper, printing and reproduction",2024,10.62,19.65,44.57,2.86,32.92,4.24,19.49,0
+IT,Italy,C24_C25,"Manufacture of basic metals and fabricated metal products, except machinery and equipment",2024,7.19,17.8,52.83,1.61,27.76,6.0,19.39,0
+IT,Italy,C31-C33,"Manufacture of furniture; jewellery, musical instruments, toys; repair and installation of machinery and equipment",2024,9.41,22.21,49.85,2.04,25.89,5.34,14.11,0
+LT,Lithuania,C10-C12,Manufacture of food products; beverages and tobacco products,2024,8.48,26.93,30.67,3.49,38.9,7.73,13.47,0
+LT,Lithuania,C13-C15,"Manufacture of textiles, wearing apparel, leather and related products",2024,4.95,16.83,30.69,2.64,49.84,3.63,11.22,0
+LT,Lithuania,C16-C18,"Manufacture of wood, paper, printing and reproduction",2024,4.17,13.1,40.87,1.39,44.64,2.98,7.34,0
+LT,Lithuania,C22_C23,Manufacture of rubber and plastic products and other non-metallic mineral products,2024,13.25,16.06,41.37,6.83,35.74,12.05,18.47,1
+LT,Lithuania,C24_C25,"Manufacture of basic metals and fabricated metal products, except machinery and equipment",2024,7.48,21.05,43.21,1.39,34.35,8.31,11.08,0
+LT,Lithuania,C31-C33,"Manufacture of furniture; jewellery, musical instruments, toys; repair and installation of machinery and equipment",2024,10.54,19.54,38.7,4.41,37.16,7.28,13.79,0
+LU,Luxembourg,C24_C25,"Manufacture of basic metals and fabricated metal products, except machinery and equipment",2024,21.41,20.91,34.74,5.07,39.27,7.62,16.18,1
+LV,Latvia,C10-C12,Manufacture of food products; beverages and tobacco products,2024,11.35,14.69,40.91,2.43,41.97,6.16,8.32,0
+LV,Latvia,C13-C15,"Manufacture of textiles, wearing apparel, leather and related products",2024,3.95,14.98,33.67,1.07,50.28,0.55,3.82,0
+LV,Latvia,C16-C18,"Manufacture of wood, paper, printing and reproduction",2024,6.54,11.0,32.46,1.83,54.7,4.98,6.23,0
+LV,Latvia,C20,Manufacture of chemicals and chemical products,2024,9.57,36.88,34.04,11.7,17.38,12.06,29.08,0
+LV,Latvia,C21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,2024,16.67,16.67,41.67,25.0,16.67,25.0,25.0,1
+LV,Latvia,C22_C23,Manufacture of rubber and plastic products and other non-metallic mineral products,2024,7.89,19.06,46.2,5.77,28.98,10.74,15.68,0
+LV,Latvia,C24_C25,"Manufacture of basic metals and fabricated metal products, except machinery and equipment",2024,6.77,12.3,44.11,1.53,42.06,4.18,8.99,0
+LV,Latvia,C26,"Manufacture of computer, electronic and optical products",2024,22.58,27.06,31.18,12.9,28.85,23.48,29.93,1
+LV,Latvia,C27,Manufacture of electrical equipment,2024,15.79,30.94,39.55,6.38,23.13,12.44,15.47,1
+LV,Latvia,C28,Manufacture of machinery and equipment n.e.c.,2024,14.29,31.45,37.32,4.01,27.22,11.58,13.59,1
+LV,Latvia,C29_C30,"Manufacture of motor vehicles, trailers, semi-trailers and of other transport equipment",2024,12.65,29.8,29.41,9.41,31.37,13.33,20.0,1
+LV,Latvia,C31-C33,"Manufacture of furniture; jewellery, musical instruments, toys; repair and installation of machinery and equipment",2024,8.28,14.75,34.99,2.28,47.99,4.07,10.07,0
+MT,Malta,C10-C12,Manufacture of food products; beverages and tobacco products,2024,7.8,23.07,44.89,9.6,22.44,12.92,23.69,0
+MT,Malta,C16-C18,"Manufacture of wood, paper, printing and reproduction",2024,21.37,28.11,52.2,11.27,8.42,15.81,32.65,1
+MT,Malta,C22_C23,Manufacture of rubber and plastic products and other non-metallic mineral products,2024,13.39,21.95,30.7,1.76,45.59,7.25,16.03,1
+MT,Malta,C24_C25,"Manufacture of basic metals and fabricated metal products, except machinery and equipment",2024,6.38,27.09,37.05,0.0,35.85,10.76,17.13,0
+MT,Malta,C31-C33,"Manufacture of furniture; jewellery, musical instruments, toys; repair and installation of machinery and equipment",2024,20.87,34.77,34.43,6.97,23.83,19.23,30.01,1
+NL,Netherlands,C10-C12,Manufacture of food products; beverages and tobacco products,2024,15.76,32.85,35.65,8.17,23.33,17.3,27.91,1
+NL,Netherlands,C13-C15,"Manufacture of textiles, wearing apparel, leather and related products",2024,17.84,35.81,41.14,7.5,15.55,12.33,22.7,1
+NL,Netherlands,C16-C18,"Manufacture of wood, paper, printing and reproduction",2024,19.04,31.44,36.38,9.93,22.25,12.02,23.44,1
+NL,Netherlands,C19,Manufacture of coke and refined petroleum products,2024,19.64,60.71,14.29,25.0,0.0,44.64,44.64,1
+NL,Netherlands,C20,Manufacture of chemicals and chemical products,2024,24.38,49.36,29.16,19.09,2.39,33.71,46.61,1
+NL,Netherlands,C21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,2024,35.46,48.14,16.64,28.52,6.71,46.04,55.64,1
+NL,Netherlands,C22_C23,Manufacture of rubber and plastic products and other non-metallic mineral products,2024,20.8,35.56,44.77,7.62,12.05,15.56,24.45,1
+NL,Netherlands,C24_C25,"Manufacture of basic metals and fabricated metal products, except machinery and equipment",2024,9.35,26.58,42.01,5.03,26.38,12.18,23.09,0
+NL,Netherlands,C26,"Manufacture of computer, electronic and optical products",2024,31.0,51.87,25.74,17.03,5.36,31.95,36.32,1
+NL,Netherlands,C27,Manufacture of electrical equipment,2024,19.3,36.18,39.85,14.52,9.45,24.2,34.15,1
+NL,Netherlands,C28,Manufacture of machinery and equipment n.e.c.,2024,26.52,42.62,33.26,13.37,10.76,25.55,36.34,1
+NL,Netherlands,C29_C30,"Manufacture of motor vehicles, trailers, semi-trailers and of other transport equipment",2024,14.3,29.75,38.99,11.75,19.52,14.65,28.38,1
+NL,Netherlands,C31-C33,"Manufacture of furniture; jewellery, musical instruments, toys; repair and installation of machinery and equipment",2024,18.77,32.14,44.82,4.22,18.82,14.26,23.32,1
+NO,Norway,C10-C12,Manufacture of food products; beverages and tobacco products,2024,8.34,34.4,41.51,6.15,17.94,8.07,24.93,0
+NO,Norway,C13-C15,"Manufacture of textiles, wearing apparel, leather and related products",2024,16.14,67.87,12.54,2.11,17.46,9.21,26.02,1
+NO,Norway,C16-C18,"Manufacture of wood, paper, printing and reproduction",2024,18.5,42.7,39.74,7.27,10.28,10.76,31.66,1
+NO,Norway,C20,Manufacture of chemicals and chemical products,2024,31.38,50.78,27.34,21.88,0.0,42.58,54.81,1
+NO,Norway,C21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,2024,7.69,46.15,23.08,23.08,7.69,46.15,61.54,0
+NO,Norway,C22_C23,Manufacture of rubber and plastic products and other non-metallic mineral products,2024,12.01,28.11,57.95,5.9,8.03,9.91,36.06,1
+NO,Norway,C24_C25,"Manufacture of basic metals and fabricated metal products, except machinery and equipment",2024,16.56,37.42,51.84,3.62,7.13,10.12,28.03,1
+NO,Norway,C26,"Manufacture of computer, electronic and optical products",2024,40.09,62.72,12.43,24.84,0.0,57.43,72.13,1
+NO,Norway,C27,Manufacture of electrical equipment,2024,22.53,41.81,41.6,11.85,4.75,16.02,40.31,1
+NO,Norway,C28,Manufacture of machinery and equipment n.e.c.,2024,16.67,47.8,45.9,4.9,1.4,17.78,39.27,1
+NO,Norway,C29_C30,"Manufacture of motor vehicles, trailers, semi-trailers and of other transport equipment",2024,20.51,36.21,42.17,5.77,15.85,13.39,40.85,1
+NO,Norway,C31-C33,"Manufacture of furniture; jewellery, musical instruments, toys; repair and installation of machinery and equipment",2024,10.52,31.66,49.17,3.96,15.21,10.99,23.12,0
+PL,Poland,C10-C12,Manufacture of food products; beverages and tobacco products,2024,3.62,15.65,34.32,2.39,47.64,13.48,21.98,0
+PL,Poland,C13-C15,"Manufacture of textiles, wearing apparel, leather and related products",2024,3.22,13.35,38.13,4.33,44.19,10.63,19.25,0
+PL,Poland,C16-C18,"Manufacture of wood, paper, printing and reproduction",2024,3.36,18.31,37.27,3.05,41.38,15.39,25.83,0
+PL,Poland,C22_C23,Manufacture of rubber and plastic products and other non-metallic mineral products,2024,6.99,24.61,41.29,4.37,29.73,21.46,36.75,0
+PL,Poland,C24_C25,"Manufacture of basic metals and fabricated metal products, except machinery and equipment",2024,3.33,19.14,40.89,2.19,37.78,15.45,25.81,0
+PL,Poland,C26,"Manufacture of computer, electronic and optical products",2024,11.9,55.32,21.14,15.54,8.02,53.99,58.39,1
+PL,Poland,C27,Manufacture of electrical equipment,2024,7.87,47.15,32.34,5.91,14.61,32.97,45.64,0
+PL,Poland,C28,Manufacture of machinery and equipment n.e.c.,2024,4.74,36.67,40.69,2.81,19.83,22.82,37.24,0
+PL,Poland,C29_C30,"Manufacture of motor vehicles, trailers, semi-trailers and of other transport equipment",2024,13.29,39.98,31.17,14.08,14.77,38.94,53.84,1
+PL,Poland,C31-C33,"Manufacture of furniture; jewellery, musical instruments, toys; repair and installation of machinery and equipment",2024,5.61,22.21,35.61,3.25,38.92,18.28,27.05,0
+PT,Portugal,C10-C12,Manufacture of food products; beverages and tobacco products,2024,6.9,25.12,42.34,5.69,26.86,8.14,27.7,0
+PT,Portugal,C13-C15,"Manufacture of textiles, wearing apparel, leather and related products",2024,4.22,9.58,42.17,1.69,46.56,2.0,11.97,0
+PT,Portugal,C19,Manufacture of coke and refined petroleum products,2024,12.5,12.5,50.0,12.5,25.0,25.0,25.0,1
+PT,Portugal,C20,Manufacture of chemicals and chemical products,2024,11.62,49.19,33.31,8.43,9.08,19.04,38.82,1
+PT,Portugal,C21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,2024,17.6,60.31,15.64,24.05,0.0,48.99,65.82,1
+PT,Portugal,C22_C23,Manufacture of rubber and plastic products and other non-metallic mineral products,2024,12.1,31.53,47.37,3.75,17.36,12.52,26.64,1
+PT,Portugal,C24_C25,"Manufacture of basic metals and fabricated metal products, except machinery and equipment",2024,2.15,20.84,51.01,1.96,26.2,5.72,22.8,0
+PT,Portugal,C26,"Manufacture of computer, electronic and optical products",2024,25.32,44.5,27.08,22.12,6.3,34.94,50.27,1
+PT,Portugal,C27,Manufacture of electrical equipment,2024,12.79,38.96,43.34,5.97,11.73,16.3,31.05,1
+PT,Portugal,C28,Manufacture of machinery and equipment n.e.c.,2024,12.71,43.41,38.07,6.33,12.19,13.19,30.02,1
+PT,Portugal,C29_C30,"Manufacture of motor vehicles, trailers, semi-trailers and of other transport equipment",2024,17.44,30.44,39.22,15.05,15.29,23.47,30.71,1
+RO,Romania,C10-C12,Manufacture of food products; beverages and tobacco products,2024,0.32,12.79,43.52,1.75,41.93,5.75,8.62,0
+RO,Romania,C13-C15,"Manufacture of textiles, wearing apparel, leather and related products",2024,1.19,6.75,48.76,0.39,44.1,3.56,7.73,0
+RO,Romania,C16-C18,"Manufacture of wood, paper, printing and reproduction",2024,0.46,10.47,57.3,0.37,31.86,3.85,7.15,0
+RO,Romania,C19,Manufacture of coke and refined petroleum products,2024,16.67,16.67,41.67,16.67,25.0,25.0,33.33,1
+RO,Romania,C20,Manufacture of chemicals and chemical products,2024,3.04,16.11,53.94,0.64,29.3,7.37,10.75,0
+RO,Romania,C21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,2024,3.66,44.04,40.54,3.76,11.66,21.48,30.76,0
+RO,Romania,C22_C23,Manufacture of rubber and plastic products and other non-metallic mineral products,2024,2.07,19.1,48.03,0.85,32.02,5.78,12.31,0
+RO,Romania,C24_C25,"Manufacture of basic metals and fabricated metal products, except machinery and equipment",2024,0.62,11.76,50.97,0.31,36.96,3.81,9.48,0
+RO,Romania,C26,"Manufacture of computer, electronic and optical products",2024,9.74,40.08,31.96,5.21,22.76,24.24,29.95,0
+RO,Romania,C27,Manufacture of electrical equipment,2024,1.58,22.05,50.95,1.57,25.42,9.07,15.73,0
+RO,Romania,C28,Manufacture of machinery and equipment n.e.c.,2024,1.87,13.08,50.9,0.28,35.74,6.55,11.52,0
+RO,Romania,C29_C30,"Manufacture of motor vehicles, trailers, semi-trailers and of other transport equipment",2024,6.56,27.57,43.06,4.65,24.72,22.63,30.46,0
+RO,Romania,C31-C33,"Manufacture of furniture; jewellery, musical instruments, toys; repair and installation of machinery and equipment",2024,0.44,12.21,50.67,0.09,37.03,4.97,10.45,0
+RS,Serbia,C10-C12,Manufacture of food products; beverages and tobacco products,2024,2.11,27.75,36.95,0.8,34.51,14.55,15.92,0
+RS,Serbia,C13-C15,"Manufacture of textiles, wearing apparel, leather and related products",2024,4.34,21.63,52.66,6.93,18.78,11.55,14.61,0
+RS,Serbia,C16-C18,"Manufacture of wood, paper, printing and reproduction",2024,5.45,15.01,53.49,0.21,31.29,8.13,15.26,0
+RS,Serbia,C19,Manufacture of coke and refined petroleum products,2024,50.0,50.0,25.0,25.0,0.0,25.0,25.0,1
+RS,Serbia,C20,Manufacture of chemicals and chemical products,2024,0.74,31.97,46.4,3.38,18.25,8.04,23.06,0
+RS,Serbia,C21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,2024,0.0,48.53,38.24,7.35,5.88,19.12,42.65,0
+RS,Serbia,C22_C23,Manufacture of rubber and plastic products and other non-metallic mineral products,2024,13.75,17.68,43.93,6.14,32.25,5.31,18.62,1
+RS,Serbia,C24_C25,"Manufacture of basic metals and fabricated metal products, except machinery and equipment",2024,8.12,28.75,47.31,0.16,23.78,7.34,20.43,0
+RS,Serbia,C26,"Manufacture of computer, electronic and optical products",2024,11.11,40.43,43.17,16.4,0.0,21.78,25.66,0
+RS,Serbia,C27,Manufacture of electrical equipment,2024,1.57,38.65,36.1,8.71,16.54,15.75,33.49,0
+RS,Serbia,C28,Manufacture of machinery and equipment n.e.c.,2024,7.21,14.62,63.7,0.0,21.67,2.56,11.9,0
+RS,Serbia,C29_C30,"Manufacture of motor vehicles, trailers, semi-trailers and of other transport equipment",2024,7.76,34.7,43.29,11.06,10.95,19.9,27.66,0
+RS,Serbia,C31-C33,"Manufacture of furniture; jewellery, musical instruments, toys; repair and installation of machinery and equipment",2024,4.76,23.25,60.77,6.09,9.89,7.56,16.64,0
+SE,Sweden,C10-C12,Manufacture of food products; beverages and tobacco products,2024,17.24,29.67,31.36,10.6,28.37,5.46,18.59,1
+SE,Sweden,C13-C15,"Manufacture of textiles, wearing apparel, leather and related products",2024,16.79,53.92,38.21,7.88,0.0,10.39,27.41,1
+SE,Sweden,C16-C18,"Manufacture of wood, paper, printing and reproduction",2024,17.56,41.92,44.27,8.11,5.7,7.86,32.33,1
+SE,Sweden,C19,Manufacture of coke and refined petroleum products,2024,50.0,50.0,0.0,50.0,0.0,75.0,87.5,1
+SE,Sweden,C20,Manufacture of chemicals and chemical products,2024,20.79,58.23,18.57,23.19,0.0,21.04,46.8,1
+SE,Sweden,C21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,2024,26.97,67.01,7.27,25.72,0.0,32.5,60.38,1
+SE,Sweden,C22_C23,Manufacture of rubber and plastic products and other non-metallic mineral products,2024,15.8,46.75,37.16,12.64,3.46,12.07,37.31,1
+SE,Sweden,C24_C25,"Manufacture of basic metals and fabricated metal products, except machinery and equipment",2024,15.84,47.96,33.4,10.41,8.24,6.31,34.07,1
+SE,Sweden,C26,"Manufacture of computer, electronic and optical products",2024,31.77,54.45,25.83,19.71,0.0,23.78,43.01,1
+SI,Slovenia,C10-C12,Manufacture of food products; beverages and tobacco products,2024,6.79,27.65,34.1,5.01,33.23,6.87,19.77,0
+SI,Slovenia,C13-C15,"Manufacture of textiles, wearing apparel, leather and related products",2024,15.75,26.62,45.0,2.61,25.77,7.46,22.14,1
+SI,Slovenia,C16-C18,"Manufacture of wood, paper, printing and reproduction",2024,19.04,19.98,34.99,1.86,43.17,7.96,24.07,1
+SI,Slovenia,C22_C23,Manufacture of rubber and plastic products and other non-metallic mineral products,2024,18.15,19.01,34.31,5.82,40.86,13.07,15.96,1
+SI,Slovenia,C24_C25,"Manufacture of basic metals and fabricated metal products, except machinery and equipment",2024,17.19,14.21,42.95,1.95,40.89,4.86,19.35,1
+SI,Slovenia,C26,"Manufacture of computer, electronic and optical products",2024,69.47,38.03,28.31,33.66,0.0,41.29,56.43,1
+SI,Slovenia,C27,Manufacture of electrical equipment,2024,45.84,27.56,24.25,25.03,23.16,29.31,45.56,1
+SI,Slovenia,C28,Manufacture of machinery and equipment n.e.c.,2024,26.4,50.94,39.26,6.66,3.13,31.89,59.8,1
+SI,Slovenia,C29_C30,"Manufacture of motor vehicles, trailers, semi-trailers and of other transport equipment",2024,20.83,27.27,49.9,20.83,2.01,33.67,48.1,1
+SK,Slovakia,C10-C12,Manufacture of food products; beverages and tobacco products,2024,4.88,12.28,39.95,1.1,46.68,4.16,9.29,0
+SK,Slovakia,C13-C15,"Manufacture of textiles, wearing apparel, leather and related products",2024,1.97,11.98,29.89,0.0,58.12,4.71,11.91,0
+SK,Slovakia,C16-C18,"Manufacture of wood, paper, printing and reproduction",2024,4.64,9.57,30.93,0.75,58.74,4.64,13.46,0
+SK,Slovakia,C19,Manufacture of coke and refined petroleum products,2024,33.33,66.67,0.0,33.33,0.0,66.67,66.67,1
+SK,Slovakia,C20,Manufacture of chemicals and chemical products,2024,14.22,31.34,42.56,6.18,19.92,20.91,23.12,1
+SK,Slovakia,C21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,2024,11.4,56.14,21.93,5.26,16.67,21.93,32.46,0
+SK,Slovakia,C22_C23,Manufacture of rubber and plastic products and other non-metallic mineral products,2024,9.35,17.7,35.43,2.43,44.44,9.51,23.59,0
+SK,Slovakia,C24_C25,"Manufacture of basic metals and fabricated metal products, except machinery and equipment",2024,6.21,14.05,46.26,0.34,39.34,3.92,8.65,0
+SK,Slovakia,C26,"Manufacture of computer, electronic and optical products",2024,19.88,29.78,35.94,14.43,19.85,23.28,34.47,1
+SK,Slovakia,C27,Manufacture of electrical equipment,2024,14.61,34.98,31.5,7.93,25.59,16.82,22.18,1
+SK,Slovakia,C28,Manufacture of machinery and equipment n.e.c.,2024,17.92,35.75,41.65,6.37,16.24,17.97,26.33,1
+SK,Slovakia,C29_C30,"Manufacture of motor vehicles, trailers, semi-trailers and of other transport equipment",2024,15.85,43.62,26.43,11.43,18.52,35.32,47.4,1
+SK,Slovakia,C31-C33,"Manufacture of furniture; jewellery, musical instruments, toys; repair and installation of machinery and equipment",2024,3.01,22.99,41.36,1.35,34.31,7.22,11.26,0
